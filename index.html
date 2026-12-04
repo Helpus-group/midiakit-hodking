@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HODKING · Midiakit · DJ e produtor · Tech House</title>
+<meta name="description" content="Midiakit do HODKING (Renan Souza), DJ e produtor de Ubatuba/SP. Tech House, Deep House, Nu Disco, Electro House e Melodic Techno. Booking pelo WhatsApp.">
+<meta property="og:title" content="HODKING · Midiakit">
+<meta property="og:description" content="DJ e produtor de Ubatuba/SP. Tech House, Deep House, Nu Disco, Electro House e Melodic Techno.">
+<meta property="og:image" content="assets/fotos/hero.webp">
+<meta name="theme-color" content="#7A3CFF">
+<link rel="icon" href="assets/logo/hk-coroa.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/fotos/h07.webp">
+<link rel="stylesheet" href="assets/cx/three-animated-gradients.css">
+<link rel="stylesheet" href="assets/cx/paineis-dither.css">
+<link rel="stylesheet" href="assets/cx/grain-overlay.css">
+<link rel="stylesheet" href="assets/cx/fluid-mesh-gradient.css">
+<link rel="stylesheet" href="assets/cx/cards-foco.css">
+<link rel="stylesheet" href="assets/cx/swatch-accordion.css">
+<link rel="stylesheet" href="assets/cx/bento-gallery.css">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="is-intro is-abertura">
+
+<!-- Fundo único da página inteira (3 Animated Gradients: halos branco, roxo e azul): fica parado, os blocos andam por cima -->
+<div class="cenario" aria-hidden="true">
+  <div class="cenario-halos" data-cx="three-animated-gradients" data-efeito="lava" data-cores="#7A3CFF,#3B4BE0,#A47BFF"></div>
+  <div class="cenario-veu"></div>
+</div>
+
+<!-- Topo: aparece depois da hero -->
+<header class="topo" id="topo">
+  <a class="topo-marca" href="#inicio" aria-label="HODKING, voltar ao início"><img src="assets/logo/hodking-branco.svg" alt="HODKING" width="110" height="29"></a>
+  <nav class="topo-menu" aria-label="Seções">
+    <a href="#bio">Bio</a><a href="#som">Sonoridade</a><a href="#musica">Spotify</a><a href="#soundcloud">SoundCloud</a><a href="#clubes">Clubes</a><a href="#galeria">Galeria</a><a href="#redes">Redes</a>
+  </nav>
+  <a class="topo-cta" href="#booking">Booking</a>
+</header>
+
+
+<main>
+
+<!-- HERO: a logo vira portal; do outro lado, a foto no centro com as seções por cima -->
+<section class="hero" id="inicio" aria-label="Abertura">
+  <div class="hero-palco">
+    <div class="hero-fundo" data-cx="fluid-mesh-gradient" data-c1="#17123F" data-c2="#2E1F7A" data-c3="#0F1A55" data-c4="#24166A" data-grao="0" data-deformacao="1.5" data-velocidade="1" data-qualidade="0.5"></div>
+    <div class="hero-grao" data-cx="grain-overlay" data-opacidade="0.05" data-tamanho="40" data-velocidade="12" data-mistura="soft-light"></div>
+
+    <div class="cena">
+      <div class="cena-mundo">
+        <div class="cena-paineis" data-cx="paineis-dither" data-cor="#3341C9" data-cor-escura="#0D0B2B" data-ponto="3" data-intervalo="2.6" data-grao="sim">
+          <img src="assets/fotos/c05.webp" alt="HODKING de óculos escuros, segurando o fone no pescoço" width="720" height="1080" data-posicao="50% 30%" data-fila="assets/fotos/c04.webp, assets/fotos/c11.webp, assets/fotos/c09.webp">
+          <img src="assets/fotos/h07.webp" alt="HODKING de blusa clara, com o fone no ouvido" width="900" height="1350" data-posicao="50% 30%" data-fila="assets/fotos/c12.webp, assets/fotos/c06.webp, assets/fotos/c08.webp">
+          <img src="assets/fotos/c07.webp" alt="HODKING de blazer, ajustando o punho" width="720" height="1080" data-posicao="50% 30%" data-fila="assets/fotos/c10.webp, assets/fotos/c02.webp, assets/fotos/c05.webp">
+        </div>
+        <div class="cena-centro">
+          <div class="cena-topo">
+            <h1 class="cena-nome"><img src="assets/logo/hodking-branco.svg" alt="HODKING" width="671" height="174"></h1>
+            <p class="cena-a">Midiakit<br><span>2026</span></p>
+          </div>
+          <nav class="cena-menu" aria-label="Seções do midiakit">
+          <a href="#bio">Bio</a><a href="#som">Sonoridade</a><a href="#musica">Spotify</a><a href="#soundcloud">SoundCloud</a><a href="#clubes">Clubes</a><a href="#galeria">Galeria</a><a href="#redes">Redes</a><a href="#booking">Booking</a>
+        </nav>
+        </div>
+      </div>
+      <div class="cena-grao" data-cx="grain-overlay" data-opacidade="0.025" data-tamanho="40" data-velocidade="12" data-mistura="soft-light"></div>
+    </div>
+
+    <!-- a "porta": a logo branca, desenhada em vetor a cada quadro (não pixeliza no zoom) -->
+    <svg class="porta" aria-hidden="true" preserveAspectRatio="none">
+      <g class="porta-logo" fill="#fff" fill-rule="evenodd"><path class="letra" style="--i:0" d="M29.15 55.37L68.20 55.37L68.20 6.54C68.20 4.31 70.02 2.49 72.25 2.49L93.30 2.49C95.28 2.49 96.98 3.94 97.30 5.89C97.37 6.19 97.41 6.51 97.41 6.83C97.41 42.48 97.39 78.13 97.41 113.79C97.41 115.98 95.69 117.16 93.79 117.77C87.07 119.93 80.44 122.32 73.71 124.48C71.97 125.03 69.63 125.45 68.62 123.47C68.03 122.32 68.23 120.68 68.23 119.42C68.23 107.78 68.20 96.15 68.20 84.52L29.15 84.52L29.15 133.11C29.15 135.34 27.33 137.16 25.10 137.16L4.05 137.16C1.82 137.16 0.00 135.34 0.00 133.11L0.00 6.83C0.00 4.59 1.82 2.77 4.05 2.77L25.10 2.77C27.33 2.77 29.15 4.59 29.15 6.83L29.15 55.37Z"/><path class="letra" style="--i:1" d="M172.23 0.00C210.79 0.00 242.05 31.26 242.05 69.82C242.05 108.39 210.79 139.65 172.23 139.65C149.23 139.65 127.86 128.40 114.80 109.54C114.54 109.16 114.47 108.73 114.61 108.29C114.76 107.85 115.06 107.54 115.50 107.39L141.92 98.17C142.45 97.99 143.00 98.12 143.40 98.51C151.06 106.21 161.37 110.50 172.23 110.50C194.69 110.50 212.90 92.29 212.90 69.82C212.90 47.36 194.69 29.15 172.23 29.15C149.76 29.15 131.55 47.36 131.55 69.82C131.55 76.73 133.28 83.48 136.63 89.52C136.84 89.90 136.87 90.31 136.72 90.71C136.56 91.12 136.27 91.41 135.86 91.55L110.79 100.29C110.10 100.53 109.35 100.22 109.04 99.56C104.65 90.24 102.40 80.12 102.40 69.82C102.40 31.26 133.66 0.00 172.23 0.00Z"/><path class="letra" style="--i:2" d="M339.10 18.26L339.10 6.67C339.10 4.44 340.93 2.62 343.16 2.62L364.20 2.62C366.43 2.62 368.25 4.44 368.25 6.67L368.25 42.70L398.58 4.43C399.77 2.92 401.57 2.37 403.43 2.36L431.65 2.29C433.24 2.28 434.09 3.61 434.15 5.07C434.20 6.16 433.85 7.43 433.17 8.29L382.41 71.96L429.33 130.82C430.02 131.68 430.36 132.95 430.32 134.05C430.25 135.51 429.40 136.83 427.81 136.83C418.40 136.80 409.00 136.78 399.59 136.76C397.75 136.75 396.02 136.16 394.78 134.74C383.24 121.38 371.70 108.02 360.15 94.66C355.53 104.66 343.04 118.38 334.94 124.18C323.42 132.42 309.69 136.59 295.56 136.59L285.53 136.59C284.75 136.59 284.11 135.95 284.11 135.17L284.11 114.68C284.11 113.90 284.75 113.26 285.53 113.26L292.06 113.26C314.67 113.26 333.18 94.75 333.18 72.14C333.18 49.53 314.67 31.02 292.06 31.02L276.25 31.02L276.28 101.94L276.28 118.34C276.28 119.61 276.48 121.25 275.89 122.39C274.88 124.37 272.54 123.96 270.80 123.40C264.07 121.25 257.44 118.86 250.72 116.70C248.82 116.09 247.10 114.91 247.10 112.71L247.10 6.25C247.10 4.02 248.92 2.20 251.15 2.20L295.56 2.20C311.61 2.20 326.95 7.92 339.10 18.26Z"/><path class="letra" style="--i:3" d="M364.59 136.81L347.88 136.79C345.18 136.79 344.20 134.29 345.96 132.31C348.72 129.20 351.73 126.20 354.68 123.26C357.68 120.28 360.72 117.34 363.73 114.37C365.65 112.48 368.23 113.04 368.23 115.97L368.23 133.27C368.23 135.52 366.81 136.82 364.59 136.81Z"/><path class="letra" style="--i:4" d="M443.19 2.49L464.24 2.49C466.47 2.49 468.29 4.31 468.29 6.54C468.29 44.07 468.32 81.60 468.32 119.13C468.32 120.40 468.52 122.03 467.93 123.18C466.93 125.16 464.58 124.75 462.84 124.19C456.11 122.04 449.48 119.64 442.76 117.48C440.87 116.88 439.14 115.70 439.14 113.50C439.16 77.85 439.14 42.19 439.14 6.54C439.14 4.31 440.96 2.49 443.19 2.49Z"/><path class="letra" style="--i:5" d="M502.57 72.18C502.57 92.58 502.55 112.97 502.55 133.36C502.55 135.59 500.73 137.41 498.50 137.41L477.45 137.41C475.22 137.41 473.40 135.59 473.40 133.36C473.40 91.09 473.40 48.81 473.40 6.54C473.40 4.31 475.22 2.49 477.45 2.49L497.33 2.49C499.92 2.49 501.47 3.44 502.43 5.95L540.48 75.94C540.48 52.81 540.45 29.67 540.45 6.54C540.45 4.31 542.27 2.49 544.50 2.49L565.55 2.49C567.78 2.49 569.60 4.31 569.60 6.54C569.60 61.93 569.46 117.32 569.46 172.71C569.46 173.36 569.05 173.90 568.43 174.08C567.82 174.26 567.18 174.02 566.84 173.48L502.57 72.18Z"/><path class="letra" style="--i:6" d="M668.05 2.49L669.93 2.49C670.71 2.49 671.35 3.13 671.35 3.91L671.35 29.60C671.35 30.01 671.19 30.36 670.89 30.64C670.59 30.92 670.23 31.05 669.82 31.02L669.38 30.99C668.76 31.36 668.04 31.57 667.30 31.57C659.72 31.57 652.14 31.51 644.56 31.51L644.46 31.51C622.53 31.51 603.79 46.84 603.79 69.52C603.79 80.51 608.07 91.34 615.30 99.58C622.20 107.45 631.68 112.78 642.21 113.41C642.20 108.46 642.16 103.51 642.15 98.57L627.16 98.57C624.97 98.57 623.78 96.85 623.18 94.96C621.02 88.23 618.62 81.60 616.47 74.87C615.91 73.14 615.50 70.79 617.48 69.78C618.63 69.20 620.26 69.39 621.53 69.39C636.78 69.39 652.04 69.42 667.30 69.42C667.37 69.42 667.44 69.42 667.51 69.43C668.73 69.25 669.99 69.43 670.75 70.53C671.32 71.37 671.36 72.43 671.35 73.38L671.35 73.46C671.35 94.11 671.35 114.76 671.35 135.41C671.35 136.19 670.71 136.83 669.93 136.83L641.81 136.83C604.34 136.83 574.64 105.96 574.64 69.65L574.64 69.59L574.64 69.53C574.64 49.40 583.20 31.08 598.67 18.27C610.22 8.72 624.39 3.07 639.38 2.54C641.14 2.42 642.94 2.33 644.70 2.36L644.73 2.36C652.23 2.47 659.80 2.42 667.30 2.42C667.55 2.42 667.80 2.44 668.05 2.49Z"/></g>
+    </svg>
+
+    <div class="selo" aria-hidden="true">
+      <svg class="selo-svg" viewBox="0 0 282.11 378.36"><g fill-rule="evenodd"><path class="selo-p" style="--i:0" d="M92.46 227.77L39.56 227.77L39.56 161.64C39.56 158.62 37.10 156.15 34.07 156.15L5.57 156.15C2.88 156.15 0.58 158.11 0.15 160.75C0.05 161.17 0.00 161.60 0.00 162.02C0.00 210.32 0.02 256.34 0.00 304.63C0.00 307.60 2.15 310.82 4.90 312.30C14.86 319.40 21.70 323.51 32.10 329.57C34.31 330.57 37.63 330.89 39.00 328.21C39.79 326.65 39.52 324.44 39.52 322.72C39.52 306.97 39.56 283.02 39.56 267.26L92.46 267.26L92.27 354.48C92.27 357.50 94.10 360.44 97.76 361.98L125.49 376.76C128.48 378.36 131.82 374.84 131.82 371.96L131.94 161.67C131.94 158.65 129.47 156.18 126.45 156.18L97.94 156.18C94.92 156.18 92.46 158.65 92.46 161.67L92.46 227.77Z"/><path class="selo-p" style="--i:1" d="M153.77 157.06C154.61 156.54 155.60 156.24 156.66 156.24L185.16 156.24C188.19 156.24 190.65 158.70 190.65 161.73L190.65 210.88L233.87 159.05C235.48 157.01 237.91 156.25 240.43 156.25L278.65 156.15C280.81 156.14 281.96 157.94 282.05 159.92C282.11 161.40 281.64 163.12 280.71 164.28L209.83 250.52L279.97 304.39C280.90 305.56 281.37 307.28 281.31 308.76C281.26 309.74 280.95 310.68 280.39 311.38C279.76 312.16 253.54 325.71 246.40 329.20C242.30 331.20 238.99 330.27 235.46 327.56L190.40 293.67C190.40 306.97 190.61 342.89 190.61 356.22C190.61 358.43 189.50 359.77 187.89 360.64C181.92 363.83 170.11 370.38 157.73 376.60C154.24 378.36 150.88 375.32 150.88 371.80C150.88 314.92 150.88 218.78 150.88 161.89C150.88 159.81 152.05 157.99 153.77 157.06Z"/><path class="selo-p" style="--i:2" d="M141.28 54.00L117.63 94.80L131.57 134.02C132.02 135.29 131.07 136.60 129.71 136.58L74.04 136.50C73.27 136.49 72.62 136.07 72.30 135.37L34.05 50.76C33.72 50.02 33.86 49.21 34.43 48.63C34.99 48.05 35.81 47.88 36.56 48.18L93.38 71.28C94.37 71.68 94.85 72.81 94.45 73.79L87.53 90.55C87.12 91.53 85.99 92.00 85.00 91.60L75.13 87.52L87.21 114.02L101.05 114.22L94.17 94.88C94.01 94.42 94.02 93.96 94.21 93.51C107.41 61.73 125.61 32.99 139.58 1.53C140.26 0.00 142.30 0.00 142.98 1.53C156.95 32.99 175.15 61.73 188.36 93.51C188.54 93.96 188.56 94.42 188.39 94.88L181.52 114.22L195.36 114.02L207.44 87.52L197.57 91.60C196.58 92.00 195.44 91.53 195.03 90.55L188.12 73.79C187.71 72.81 188.19 71.68 189.18 71.28L246.00 48.18C246.75 47.88 247.57 48.05 248.14 48.63C248.70 49.21 248.84 50.02 248.51 50.76L210.26 135.37C209.94 136.07 209.29 136.49 208.52 136.50L152.85 136.58C151.49 136.60 150.54 135.29 150.99 134.02L164.93 94.80L141.28 54.00Z"/></g></svg>
+    </div>
+
+    <div class="hud" aria-hidden="true">
+      <span class="hud-d">Role para entrar<b></b></span>
+    </div>
+  </div>
+</section>
+
+<!-- BIO: frase de abertura em bloco próprio -->
+<section class="secao manifesto bloco bloco-escuro" id="bio">
+  <div class="bloco-fundo" aria-hidden="true"><div data-cx="fluid-mesh-gradient" data-c1="#17123F" data-c2="#33208A" data-c3="#0E1C5E" data-c4="#251770" data-grao="0" data-deformacao="1.6" data-velocidade="1" data-qualidade="0.5"></div><div data-cx="grain-overlay" data-opacidade="0.02" data-tamanho="40" data-velocidade="12" data-mistura="soft-light"></div></div>
+  <div class="manifesto-grade">
+    <div class="manifesto-lado">
+      <p class="rotulo">( Bio )</p>
+      <figure class="manifesto-foto moldura">
+        <img src="assets/fotos/h07.webp" alt="HODKING de blusa clara, com fone no ouvido" width="900" height="1350" loading="lazy">
+      </figure>
+    </div>
+    <p class="declaracao">Mais de uma década transformando paixão pela música <span>em experiências inesquecíveis.</span></p>
+  </div>
+</section>
+
+<!-- RELEASE -->
+<section class="secao bio bloco bloco-branco" id="release" aria-label="Release">
+  <div class="bloco-fundo" aria-hidden="true"><div data-cx="fluid-mesh-gradient" data-c1="#FFFFFF" data-c2="#A47DFF" data-c3="#CDB9FF" data-c4="#EADFFF" data-grao="0" data-deformacao="1.9" data-velocidade="1" data-qualidade="0.5"></div><div data-cx="grain-overlay" data-opacidade="0.014" data-tamanho="40" data-velocidade="12" data-mistura="soft-light"></div></div>
+  <div class="cab-grande">
+    <p class="rotulo">( Bio · Release )</p>
+    <h2 class="gigante">Release</h2>
+  </div>
+  <div class="bio-grade">
+    <div class="bio-fotos">
+      <figure class="bio-foto moldura">
+        <img src="assets/fotos/bio.webp" alt="Retrato do HODKING de paletó, luz vermelha e azul" width="1080" height="1620" loading="lazy">
+      </figure>
+      <figure class="bio-foto-2 moldura">
+        <img src="assets/fotos/bio-2.webp" alt="HODKING na cabine, de camiseta branca e fones laranja" width="900" height="1350" loading="lazy">
+      </figure>
+    </div>
+    <div class="bio-txt">
+      <dl class="ficha">
+        <div><dt>Origem</dt><dd>Ubatuba · Litoral Norte de SP</dd></div>
+        <div><dt>Estilos</dt><dd>Tech House · Deep House · Nu Disco · Electro House · Melodic Techno</dd></div>
+        <div><dt>Destaque</dt><dd>Summer Hits 2000</dd></div>
+      </dl>
+      <div class="release">
+        <p>Diretamente de Ubatuba, no litoral norte de São Paulo, <strong>HODKING</strong> (Renan Souza) construiu sua identidade no cenário da música eletrônica através de personalidade, versatilidade e conexão com a pista.</p>
+        <p>Com uma sonoridade que passeia entre Tech House, Deep House, Nu Disco, Electro House e Melodic Techno, seus sets combinam energia, identidade e intensidade, criando atmosferas que vão muito além da música.</p>
+        <p>Além de DJ, é produtor musical e idealizador da Summer Hits 2000, projeto que se tornou referência em entretenimento e experiências temáticas na região.</p>
+        <p>Sua trajetória é marcada pela evolução constante, pela capacidade de se reinventar e pela paixão em transformar cada apresentação em um momento único.</p>
+      </div>
+      <button class="botao" type="button" data-copiar-release>Copiar release <span aria-hidden="true">↗</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- SONORIDADE -->
+<section class="secao som bloco bloco-azul" id="som">
+  <div class="bloco-fundo" aria-hidden="true"><div data-cx="fluid-mesh-gradient" data-c1="#141A4A" data-c2="#2A2C8F" data-c3="#0E1C5E" data-c4="#22186E" data-grao="0" data-deformacao="1.6" data-velocidade="1" data-qualidade="0.5"></div><div data-cx="grain-overlay" data-opacidade="0.02" data-tamanho="40" data-velocidade="12" data-mistura="soft-light"></div></div>
+  <div class="cab-grande">
+    <p class="rotulo">( Cinco estilos )</p>
+    <h2 class="gigante">Sonoridade</h2>
+    <p class="cab-lado">Cinco estilos,<br><span>uma pista.</span></p>
+  </div>
+  <div class="som-acordeao" data-cx="swatch-accordion" data-inicial="0" data-altura="560">
+    <div data-item data-cor="#7A3CFF" data-imagem="assets/fotos/g-tech.webp" data-alt="HODKING na cabine" data-tags="Foco atual, Pista" data-aba="Tech House" data-foco="50% 35%">
+      <h3>Tech House</h3><p>Groove pulsante e grave marcado: o som que move a pista hoje.</p>
+    </div>
+    <div data-item data-cor="#2B2A7A" data-imagem="assets/fotos/g-deep.webp" data-alt="HODKING com fones, blusa clara" data-tags="Atmosfera" data-aba="Deep House" data-foco="50% 30%">
+      <h3>Deep House</h3><p>Graves profundos e clima envolvente.</p>
+    </div>
+    <div data-item data-cor="#7A3CFF" data-imagem="assets/fotos/g-nudisco.webp" data-alt="Retrato com luz azul e laranja" data-tags="Groove" data-aba="Nu Disco" data-foco="50% 30%">
+      <h3>Nu Disco</h3><p>Swing, baixo dançante e brilho.</p>
+    </div>
+    <div data-item data-cor="#2B2A7A" data-imagem="assets/fotos/g-electro.webp" data-alt="Retrato com luz rosa e ciano" data-tags="Energia" data-aba="Electro House" data-foco="50% 30%">
+      <h3>Electro House</h3><p>Energia alta e synths afiados.</p>
+    </div>
+    <div data-item data-cor="#7A3CFF" data-imagem="assets/fotos/g-melodic.webp" data-alt="HODKING de corpo inteiro no escuro" data-tags="Intensidade" data-aba="Melodic Techno" data-foco="50% 6%">
+      <h3>Melodic Techno</h3><p>Melodia e tensão para o pico da noite.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SPOTIFY -->
+<section class="secao musica bloco bloco-branco" id="musica">
+  <div class="bloco-fundo" aria-hidden="true"><div data-cx="fluid-mesh-gradient" data-c1="#FFFFFF" data-c2="#A47DFF" data-c3="#CDB9FF" data-c4="#EADFFF" data-grao="0" data-deformacao="1.9" data-velocidade="1" data-qualidade="0.5"></div><div data-cx="grain-overlay" data-opacidade="0.014" data-tamanho="40" data-velocidade="12" data-mistura="soft-light"></div></div>
+  <div class="cab-grande">
+    <p class="rotulo">( No Spotify )</p>
+    <h2 class="gigante">Música</h2>
+    <p class="cab-lado">Lançamentos<br><span>no Spotify.</span></p>
+  </div>
+  <div class="destaque">
+    <figure class="destaque-capa moldura">
+      <img src="assets/capas/no-body-radio-edit.webp" alt="Capa de No Body, de WADD e HODKING" width="640" height="640" loading="lazy">
+      <span class="selo-cor roxo">Em destaque</span>
+    </figure>
+    <div class="destaque-info">
+      <p class="rotulo">( Faixa · Spotify )</p>
+      <h3 class="destaque-nome">No Body</h3>
+      <p class="destaque-sub">WADD &amp; HODKING · Radio Edit</p>
+      <div class="embed embed-spotify" data-embed='<iframe title="No Body no Spotify" src="https://open.spotify.com/embed/track/6krlzlcFxa5zLUUoUgF0Y6?utm_source=generator&amp;theme=0" height="152" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>'></div>
+      <div class="outra">
+        <p class="rotulo">Também no Spotify</p>
+        <div class="embed" data-embed='<iframe title="Heartbeat no Spotify" src="https://open.spotify.com/embed/track/1VPKue31LVeCKoaVlchlBx?utm_source=generator&amp;theme=0" height="80" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>'></div>
+      </div>
+      <a class="botao roxo" href="https://open.spotify.com/artist/0qQdIsnaxkeDCmdCspkhcO" target="_blank" rel="noopener">Perfil no Spotify <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- SOUNDCLOUD -->
+<section class="secao soundcloud bloco bloco-roxo" id="soundcloud">
+  <div class="bloco-fundo" aria-hidden="true"><div data-cx="fluid-mesh-gradient" data-c1="#7A3CFF" data-c2="#5222D6" data-c3="#A577FF" data-c4="#6A4BFF" data-grao="0" data-deformacao="1.6" data-velocidade="1" data-qualidade="0.5"></div><div data-cx="grain-overlay" data-opacidade="0.02" data-tamanho="40" data-velocidade="12" data-mistura="soft-light"></div></div>
+  <div class="cab-grande">
+    <p class="rotulo">( Sets &amp; faixas )</p>
+    <h2 class="gigante">SoundCloud</h2>
+    <p class="cab-lado">Sets gravados<br><span>e faixas autorais.</span></p>
+  </div>
+  <div class="destaque destaque-sc">
+    <div class="destaque-info">
+      <p class="rotulo sc-tipo">( Set em destaque )</p>
+      <h3 class="destaque-nome sc-nome">Set Tech House 06.26</h3>
+      <p class="destaque-sub sc-sub">HODKING · junho de 2026</p>
+      <div class="embed sc-player"></div>
+      <ul class="sc-lista" aria-label="Outros sets e faixas no SoundCloud">
+        <li><button type="button" class="is-ativa" data-url="https://soundcloud.com/hodking/set-tech-house-06-26-hodking" data-nome="Set Tech House 06.26" data-sub="HODKING · junho de 2026" data-capa="assets/capas/sc-set-tech-house-06-26-hodking.webp"><span>Set Tech House 06.26</span><i>Set</i></button></li>
+        <li><button type="button" data-url="https://soundcloud.com/hodking/set-hodking-08-26" data-nome="Set Tech House 08.26" data-sub="HODKING · agosto de 2026" data-capa="assets/capas/sc-set-hodking-08-26.webp"><span>Set Tech House 08.26</span><i>Set</i></button></li>
+        <li><button type="button" data-url="https://soundcloud.com/hodking/lose-control" data-nome="Lose Control" data-sub="Original · 2026" data-capa="assets/capas/sc-lose-control.webp"><span>Lose Control</span><i>Faixa</i></button></li>
+        <li><button type="button" data-url="https://soundcloud.com/hodking/hodking-bassline-master-test-2" data-nome="BassLine" data-sub="Original · 2026" data-capa="assets/capas/sc-hodking-bassline-master-test-2.webp"><span>BassLine</span><i>Faixa</i></button></li>
+        <li><button type="button" data-url="https://soundcloud.com/hodking/horizonte-hodking-feat-kauze-radio-edit" data-nome="Outra Vez" data-sub="feat. Kauze · 2020" data-capa="assets/capas/sc-horizonte-hodking-feat-kauze-radio-edit.webp"><span>Outra Vez</span><i>Faixa</i></button></li>
+        <li><button type="button" data-url="https://soundcloud.com/hodking/set-hodking-260624-dance-is-teh-house-dubdogz-liu-rui-da-silva-loofy-prickle" data-nome="Set Tech House · junho" data-sub="HODKING · junho de 2024" data-capa="assets/capas/sc-set-hodking-260624-dance-is-teh-house-dubdogz-liu-rui-da-silva-loofy-prickle.webp"><span>Set Tech House · junho 2024</span><i>Set</i></button></li>
+      </ul>
+      <a class="botao roxo-escuro" href="https://soundcloud.com/hodking" target="_blank" rel="noopener">Perfil no SoundCloud <span aria-hidden="true">↗</span></a>
+    </div>
+    <figure class="destaque-capa moldura">
+      <img class="sc-capa" src="assets/capas/sc-set-tech-house-06-26-hodking.webp" alt="Capa do set" width="640" height="640" loading="lazy">
+      <span class="selo-cor azul">Set</span>
+    </figure>
+  </div>
+</section>
+
+<!-- CLUBES -->
+<section class="secao clubes bloco bloco-branco" id="clubes">
+  <div class="bloco-fundo" aria-hidden="true"><div data-cx="fluid-mesh-gradient" data-c1="#FFFFFF" data-c2="#A47DFF" data-c3="#CDB9FF" data-c4="#EADFFF" data-grao="0" data-deformacao="1.9" data-velocidade="1" data-qualidade="0.5"></div><div data-cx="grain-overlay" data-opacidade="0.014" data-tamanho="40" data-velocidade="12" data-mistura="soft-light"></div></div>
+  <div class="cab-grande">
+    <p class="rotulo">( Onde já tocou )</p>
+    <h2 class="gigante">Clubes</h2>
+    <p class="cab-lado">Do litoral norte<br><span>para a pista.</span></p>
+  </div>
+  <div class="clubes-grade">
+    <ul class="clubes-lista">
+      <li data-foto="assets/fotos/club1.webp"><strong>Areia Summer</strong><span>Ubatuba · SP</span></li>
+      <li data-foto="assets/fotos/club2.webp"><strong>180°</strong><span>Ubatuba · SP</span></li>
+      <li data-foto="assets/fotos/club3.webp"><strong>Ilha Clube</strong><span>Ubatuba · SP</span></li>
+      <li data-foto="assets/fotos/club4.webp"><strong>Laguna</strong><span>Ubatuba · SP</span></li>
+      <li data-foto="assets/fotos/club5.webp"><strong>Anchieta Café</strong><span>Ubatuba · SP</span></li>
+      <li data-foto="assets/fotos/club6.webp"><strong>Blues on the Rocks</strong><span>Ubatuba · SP</span></li>
+    </ul>
+    <figure class="clubes-foto moldura">
+      <img src="assets/fotos/club1.webp" alt="HODKING tocando" width="960" height="1200" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="secao galeria bloco bloco-roxo" id="galeria">
+  <div class="bloco-fundo" aria-hidden="true"><div data-cx="fluid-mesh-gradient" data-c1="#7A3CFF" data-c2="#5222D6" data-c3="#A577FF" data-c4="#6A4BFF" data-grao="0" data-deformacao="1.6" data-velocidade="1" data-qualidade="0.5"></div><div data-cx="grain-overlay" data-opacidade="0.02" data-tamanho="40" data-velocidade="12" data-mistura="soft-light"></div></div>
+  <div class="cab-grande">
+    <p class="rotulo">( Fotos )</p>
+    <h2 class="gigante">Galeria</h2>
+    <a class="botao roxo-escuro cab-lado" href="assets/presskit-hodking.pdf" target="_blank" rel="noopener" data-link="presskit">Presskit · fotos em alta <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="galeria-bento" data-cx="bento-gallery" data-colunas="4" data-colunas-celular="2" data-altura-linha="clamp(150px, 17vw, 250px)" data-blocos="0:2x2, 5:1x2" data-espaco="10" data-raio="24" data-moldura="nao">
+    <img src="assets/fotos/c01.webp" alt="HODKING em ensaio de estúdio" data-posicao="50% 14%" loading="lazy">
+    <img src="assets/fotos/c02.webp" alt="HODKING em ensaio de estúdio" data-posicao="50% 14%" loading="lazy">
+    <img src="assets/fotos/c03.webp" alt="HODKING em ensaio de estúdio" data-posicao="50% 14%" loading="lazy">
+    <img src="assets/fotos/c04.webp" alt="HODKING em ensaio de estúdio" data-posicao="50% 14%" loading="lazy">
+    <img src="assets/fotos/c05.webp" alt="HODKING em ensaio de estúdio" data-posicao="50% 14%" loading="lazy">
+    <img src="assets/fotos/c06.webp" alt="HODKING em ensaio de estúdio" data-posicao="50% 14%" loading="lazy">
+    <img src="assets/fotos/c07.webp" alt="HODKING em ensaio de estúdio" data-posicao="50% 14%" loading="lazy">
+    <img src="assets/fotos/c08.webp" alt="HODKING em ensaio de estúdio" data-posicao="50% 14%" loading="lazy">
+    <img src="assets/fotos/c09.webp" alt="HODKING em ensaio de estúdio" data-posicao="50% 14%" loading="lazy">
+    <img src="assets/fotos/c10.webp" alt="HODKING em ensaio de estúdio" data-posicao="50% 14%" loading="lazy">
+    <img src="assets/fotos/c11.webp" alt="HODKING em ensaio de estúdio" data-posicao="50% 14%" loading="lazy">
+    <img src="assets/fotos/c12.webp" alt="HODKING em ensaio de estúdio" data-posicao="50% 14%" loading="lazy">
+  </div>
+</section>
+
+<!-- REDES -->
+<section class="secao redes bloco bloco-branco" id="redes">
+  <div class="bloco-fundo" aria-hidden="true"><div data-cx="fluid-mesh-gradient" data-c1="#FFFFFF" data-c2="#A47DFF" data-c3="#CDB9FF" data-c4="#EADFFF" data-grao="0" data-deformacao="1.9" data-velocidade="1" data-qualidade="0.5"></div><div data-cx="grain-overlay" data-opacidade="0.014" data-tamanho="40" data-velocidade="12" data-mistura="soft-light"></div></div>
+  <div class="cab-grande">
+    <p class="rotulo">( Onde acompanhar )</p>
+    <h2 class="gigante">Redes</h2>
+    <p class="cab-lado">Sets, faixas<br><span>e bastidores.</span></p>
+  </div>
+  <ul class="redes-cards" data-cx="cards-foco" data-colunas="3" data-proporcao="4 / 3">
+    <li data-fundo="#7A3CFF"><div class="rede-ruido" data-cx="three-animated-gradients" data-efeito="ruido" data-cores="#7A3CFF,#5222D6,#B08AFF"></div><svg class="rede-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM17 7v.01"/></svg><a href="https://www.instagram.com/renansouza_hodking" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a></li>
+    <li data-fundo="#2E6BFF"><div class="rede-ruido" data-cx="three-animated-gradients" data-efeito="ruido" data-cores="#2E6BFF,#1B45D1,#7B6BFF"></div><svg class="rede-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM7.5 9.6c3-1 6.5-.7 9 .8M8 12.6c2.5-.7 5.2-.4 7.3.8M8.6 15.4c2-.5 4-.3 5.6.6"/></svg><a href="https://open.spotify.com/artist/0qQdIsnaxkeDCmdCspkhcO" target="_blank" rel="noopener">Spotify <span aria-hidden="true">↗</span></a></li>
+    <li data-fundo="#4A1FC2"><div class="rede-ruido" data-cx="three-animated-gradients" data-efeito="ruido" data-cores="#4A1FC2,#26117A,#8A5CFF"></div><svg class="rede-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15v2M6 13v4M9 11v6M12 9v8h6a3 3 0 0 0 0-6 5 5 0 0 0-6-2"/></svg><a href="https://soundcloud.com/hodking" target="_blank" rel="noopener">SoundCloud <span aria-hidden="true">↗</span></a></li>
+    <li data-fundo="#1E3FB0"><div class="rede-ruido" data-cx="three-animated-gradients" data-efeito="ruido" data-cores="#1E3FB0,#141A4A,#4A6BFF"></div><svg class="rede-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.1zM9.2 8.8c-.4 3.2 2.8 6.3 6 6l.6-1.6-2-1-1 .9a4 4 0 0 1-1.9-1.9l.9-1-1-2z"/></svg><a href="https://wa.me/5512997345893?text=Ol%C3%A1%2C%20HODKING!%20Vim%20pelo%20midiakit." target="_blank" rel="noopener">WhatsApp <span aria-hidden="true">↗</span></a></li>
+    <li data-fundo="#9A6BFF"><div class="rede-ruido" data-cx="three-animated-gradients" data-efeito="ruido" data-cores="#9A6BFF,#7A3CFF,#D2BEFF"></div><svg class="rede-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13v8M12 3v6M4.5 6.5 12 10l7.5-3.5M4.5 13.5 12 10l7.5 3.5"/></svg><a href="https://linktr.ee/Hodkingdj" target="_blank" rel="noopener">Linktree <span aria-hidden="true">↗</span></a></li>
+    <li data-fundo="#5B8BFF"><div class="rede-ruido" data-cx="three-animated-gradients" data-efeito="ruido" data-cores="#5B8BFF,#2E6BFF,#B5C8FF"></div><svg class="rede-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg><a href="mailto:hodkingmusic@gmail.com">E-mail <span aria-hidden="true">↗</span></a></li>
+  </ul>
+</section>
+
+<!-- BOOKING -->
+<section class="secao booking bloco bloco-azul" id="booking">
+  <div class="bloco-fundo" aria-hidden="true"><div data-cx="fluid-mesh-gradient" data-c1="#141A4A" data-c2="#2A2C8F" data-c3="#0E1C5E" data-c4="#22186E" data-grao="0" data-deformacao="1.6" data-velocidade="1" data-qualidade="0.5"></div><div data-cx="grain-overlay" data-opacidade="0.02" data-tamanho="40" data-velocidade="12" data-mistura="soft-light"></div></div>
+  <div class="booking-grade">
+    <figure class="booking-foto moldura">
+      <img src="assets/fotos/booking.webp" alt="HODKING de jaqueta clara e óculos escuros" width="1080" height="1620" loading="lazy">
+    </figure>
+    <div class="booking-txt">
+      <p class="rotulo">( Booking )</p>
+      <h2 class="titulo">Bora fechar <span>uma data?</span></h2>
+      <p class="booking-lead">Clubes, festas, eventos e projetos temáticos. Fale direto com o HODKING.</p>
+      <a class="botao botao-zap" href="https://wa.me/5512997345893?text=Ol%C3%A1%2C%20HODKING!%20Vim%20pelo%20midiakit%20e%20quero%20conversar%20sobre%20uma%20data." target="_blank" rel="noopener">WhatsApp · (12) 99734-5893 <span aria-hidden="true">↗</span></a>
+      <a class="booking-mail" href="mailto:hodkingmusic@gmail.com">hodkingmusic@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+<!-- RODAPÉ -->
+<footer class="rodape" id="rodape">
+  <div class="rodape-cartao">
+  <div class="bloco-fundo" aria-hidden="true"><div data-cx="fluid-mesh-gradient" data-c1="#7A3CFF" data-c2="#5222D6" data-c3="#A577FF" data-c4="#6A4BFF" data-grao="0" data-deformacao="1.6" data-velocidade="1" data-qualidade="0.5"></div><div data-cx="grain-overlay" data-opacidade="0.02" data-tamanho="40" data-velocidade="12" data-mistura="soft-light"></div></div>
+    <div class="rodape-topo">
+      <p class="rotulo">( Midiakit 2026 )</p>
+      <a class="rodape-mail" href="mailto:hodkingmusic@gmail.com">hodkingmusic@gmail.com</a>
+      <nav class="rodape-col" aria-label="Seções">
+        <p class="rotulo">Seções</p>
+        <a href="#inicio">Início</a><a href="#bio">Bio</a><a href="#som">Sonoridade</a><a href="#musica">Spotify</a><a href="#soundcloud">SoundCloud</a><a href="#clubes">Clubes</a><a href="#galeria">Galeria</a><a href="#redes">Redes</a><a href="#booking">Booking</a>
+      </nav>
+      <nav class="rodape-col" aria-label="Redes">
+        <p class="rotulo">Redes</p>
+        <a href="https://www.instagram.com/renansouza_hodking" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://open.spotify.com/artist/0qQdIsnaxkeDCmdCspkhcO" target="_blank" rel="noopener">Spotify</a>
+        <a href="https://soundcloud.com/hodking" target="_blank" rel="noopener">SoundCloud</a>
+        <a href="https://wa.me/5512997345893" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://linktr.ee/Hodkingdj" target="_blank" rel="noopener">Linktree</a>
+      </nav>
+    </div>
+    <svg class="rodape-logo" viewBox="0 0 671.36 174.26" role="img" aria-label="HODKING"><g fill="#fff" fill-rule="evenodd"><path class="rl" style="--i:0" d="M29.15 55.37L68.20 55.37L68.20 6.54C68.20 4.31 70.02 2.49 72.25 2.49L93.30 2.49C95.28 2.49 96.98 3.94 97.30 5.89C97.37 6.19 97.41 6.51 97.41 6.83C97.41 42.48 97.39 78.13 97.41 113.79C97.41 115.98 95.69 117.16 93.79 117.77C87.07 119.93 80.44 122.32 73.71 124.48C71.97 125.03 69.63 125.45 68.62 123.47C68.03 122.32 68.23 120.68 68.23 119.42C68.23 107.78 68.20 96.15 68.20 84.52L29.15 84.52L29.15 133.11C29.15 135.34 27.33 137.16 25.10 137.16L4.05 137.16C1.82 137.16 0.00 135.34 0.00 133.11L0.00 6.83C0.00 4.59 1.82 2.77 4.05 2.77L25.10 2.77C27.33 2.77 29.15 4.59 29.15 6.83L29.15 55.37Z"/><path class="rl" style="--i:1" d="M172.23 0.00C210.79 0.00 242.05 31.26 242.05 69.82C242.05 108.39 210.79 139.65 172.23 139.65C149.23 139.65 127.86 128.40 114.80 109.54C114.54 109.16 114.47 108.73 114.61 108.29C114.76 107.85 115.06 107.54 115.50 107.39L141.92 98.17C142.45 97.99 143.00 98.12 143.40 98.51C151.06 106.21 161.37 110.50 172.23 110.50C194.69 110.50 212.90 92.29 212.90 69.82C212.90 47.36 194.69 29.15 172.23 29.15C149.76 29.15 131.55 47.36 131.55 69.82C131.55 76.73 133.28 83.48 136.63 89.52C136.84 89.90 136.87 90.31 136.72 90.71C136.56 91.12 136.27 91.41 135.86 91.55L110.79 100.29C110.10 100.53 109.35 100.22 109.04 99.56C104.65 90.24 102.40 80.12 102.40 69.82C102.40 31.26 133.66 0.00 172.23 0.00Z"/><path class="rl" style="--i:2" d="M339.10 18.26L339.10 6.67C339.10 4.44 340.93 2.62 343.16 2.62L364.20 2.62C366.43 2.62 368.25 4.44 368.25 6.67L368.25 42.70L398.58 4.43C399.77 2.92 401.57 2.37 403.43 2.36L431.65 2.29C433.24 2.28 434.09 3.61 434.15 5.07C434.20 6.16 433.85 7.43 433.17 8.29L382.41 71.96L429.33 130.82C430.02 131.68 430.36 132.95 430.32 134.05C430.25 135.51 429.40 136.83 427.81 136.83C418.40 136.80 409.00 136.78 399.59 136.76C397.75 136.75 396.02 136.16 394.78 134.74C383.24 121.38 371.70 108.02 360.15 94.66C355.53 104.66 343.04 118.38 334.94 124.18C323.42 132.42 309.69 136.59 295.56 136.59L285.53 136.59C284.75 136.59 284.11 135.95 284.11 135.17L284.11 114.68C284.11 113.90 284.75 113.26 285.53 113.26L292.06 113.26C314.67 113.26 333.18 94.75 333.18 72.14C333.18 49.53 314.67 31.02 292.06 31.02L276.25 31.02L276.28 101.94L276.28 118.34C276.28 119.61 276.48 121.25 275.89 122.39C274.88 124.37 272.54 123.96 270.80 123.40C264.07 121.25 257.44 118.86 250.72 116.70C248.82 116.09 247.10 114.91 247.10 112.71L247.10 6.25C247.10 4.02 248.92 2.20 251.15 2.20L295.56 2.20C311.61 2.20 326.95 7.92 339.10 18.26Z"/><path class="rl" style="--i:3" d="M364.59 136.81L347.88 136.79C345.18 136.79 344.20 134.29 345.96 132.31C348.72 129.20 351.73 126.20 354.68 123.26C357.68 120.28 360.72 117.34 363.73 114.37C365.65 112.48 368.23 113.04 368.23 115.97L368.23 133.27C368.23 135.52 366.81 136.82 364.59 136.81Z"/><path class="rl" style="--i:4" d="M443.19 2.49L464.24 2.49C466.47 2.49 468.29 4.31 468.29 6.54C468.29 44.07 468.32 81.60 468.32 119.13C468.32 120.40 468.52 122.03 467.93 123.18C466.93 125.16 464.58 124.75 462.84 124.19C456.11 122.04 449.48 119.64 442.76 117.48C440.87 116.88 439.14 115.70 439.14 113.50C439.16 77.85 439.14 42.19 439.14 6.54C439.14 4.31 440.96 2.49 443.19 2.49Z"/><path class="rl" style="--i:5" d="M502.57 72.18C502.57 92.58 502.55 112.97 502.55 133.36C502.55 135.59 500.73 137.41 498.50 137.41L477.45 137.41C475.22 137.41 473.40 135.59 473.40 133.36C473.40 91.09 473.40 48.81 473.40 6.54C473.40 4.31 475.22 2.49 477.45 2.49L497.33 2.49C499.92 2.49 501.47 3.44 502.43 5.95L540.48 75.94C540.48 52.81 540.45 29.67 540.45 6.54C540.45 4.31 542.27 2.49 544.50 2.49L565.55 2.49C567.78 2.49 569.60 4.31 569.60 6.54C569.60 61.93 569.46 117.32 569.46 172.71C569.46 173.36 569.05 173.90 568.43 174.08C567.82 174.26 567.18 174.02 566.84 173.48L502.57 72.18Z"/><path class="rl" style="--i:6" d="M668.05 2.49L669.93 2.49C670.71 2.49 671.35 3.13 671.35 3.91L671.35 29.60C671.35 30.01 671.19 30.36 670.89 30.64C670.59 30.92 670.23 31.05 669.82 31.02L669.38 30.99C668.76 31.36 668.04 31.57 667.30 31.57C659.72 31.57 652.14 31.51 644.56 31.51L644.46 31.51C622.53 31.51 603.79 46.84 603.79 69.52C603.79 80.51 608.07 91.34 615.30 99.58C622.20 107.45 631.68 112.78 642.21 113.41C642.20 108.46 642.16 103.51 642.15 98.57L627.16 98.57C624.97 98.57 623.78 96.85 623.18 94.96C621.02 88.23 618.62 81.60 616.47 74.87C615.91 73.14 615.50 70.79 617.48 69.78C618.63 69.20 620.26 69.39 621.53 69.39C636.78 69.39 652.04 69.42 667.30 69.42C667.37 69.42 667.44 69.42 667.51 69.43C668.73 69.25 669.99 69.43 670.75 70.53C671.32 71.37 671.36 72.43 671.35 73.38L671.35 73.46C671.35 94.11 671.35 114.76 671.35 135.41C671.35 136.19 670.71 136.83 669.93 136.83L641.81 136.83C604.34 136.83 574.64 105.96 574.64 69.65L574.64 69.59L574.64 69.53C574.64 49.40 583.20 31.08 598.67 18.27C610.22 8.72 624.39 3.07 639.38 2.54C641.14 2.42 642.94 2.33 644.70 2.36L644.73 2.36C652.23 2.47 659.80 2.42 667.30 2.42C667.55 2.42 667.80 2.44 668.05 2.49Z"/></g></svg>
+    <div class="rodape-base">
+      <span>HODKING · Renan Souza · Ubatuba/SP</span>
+      <button class="rodape-pdf" type="button" onclick="window.print()">Salvar midiakit em PDF</button>
+      <a class="rodape-topo-link" href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </div>
+</footer>
+
+</main>
+
+
+
+<div class="aviso" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+<script src="assets/cx/three-animated-gradients.js"></script>
+<script src="assets/cx/paineis-dither.js"></script>
+<script src="assets/cx/grain-overlay.js"></script>
+<script src="assets/cx/fluid-mesh-gradient.js"></script>
+<script src="assets/cx/cards-foco.js"></script>
+<script src="assets/cx/swatch-accordion.js"></script>
+<script src="assets/cx/bento-gallery.js"></script>
+</body>
+</html>

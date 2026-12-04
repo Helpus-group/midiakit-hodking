@@ -1,0 +1,3 @@
+/* Fluid Mesh Gradient · cx-fluid-mesh-gradient */
+.cx-fluid-mesh-gradient { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; background: #2f7d32; }
+.cx-fluid-mesh-gradient canvas { display: block; width: 100%; height: 100%; }
