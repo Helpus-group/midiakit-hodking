@@ -126,6 +126,10 @@
     for (var i = 0; i < pilha.length - 1; i++) {
       var el = pilha[i], prox = pilha[i + 1].getBoundingClientRect().top;
       var q = Math.max(0, Math.min(1, 1 - prox / H));
+      // bloco 100% coberto pelo seguinte: desliga o fundo animado (libera o WebGL; o celular tem limite de contextos)
+      var ra = el.getBoundingClientRect(), rb = pilha[i + 1].getBoundingClientRect();
+      var coberto = rb.top <= Math.max(ra.top, 0) + 1 && rb.bottom >= Math.min(ra.bottom, H) - 1;
+      if (coberto !== el.__cob) { el.__cob = coberto; el.classList.toggle("is-coberto", coberto); }
       if (q === el.__q) continue;
       el.__q = q;
       if (q <= 0) { el.style.transform = ""; el.style.removeProperty("--cobre"); continue; }

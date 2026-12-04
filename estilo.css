@@ -254,6 +254,7 @@ main > .secao.bloco::after, .hero-palco::after { content: ""; position: absolute
 main > .secao.bloco > .bloco-fundo, .rodape-cartao > .bloco-fundo { position: absolute; inset: 0; z-index: 0; max-width: none; margin: 0; pointer-events: none; }
 main > .secao.bloco > :not(.bloco-fundo), .rodape-cartao > :not(.bloco-fundo) { position: relative; z-index: 1; }
 .bloco-fundo .cx-fluid-mesh-gradient { background: transparent; }
+.is-coberto > .bloco-fundo, .hero-palco.is-coberto > .hero-fundo, .hero-palco.is-coberto > .hero-grao { display: none; }
 .bloco-fundo .cx-grain-overlay { z-index: 1; }
 .cena-grao.cx-grain-overlay { z-index: 2; }
 .hero-grao.cx-grain-overlay { z-index: 0; }
