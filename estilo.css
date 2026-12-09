@@ -246,7 +246,7 @@ main > .secao.bloco { max-width: none; width: calc(100% - 2 * var(--lado)); marg
 /* EMPILHAMENTO: cada bloco gruda quando o fim dele chega ao pé da tela (--st, app.js) e o seguinte passa POR CIMA.
    O de baixo encolhe um pouco e escurece (--cobre: 0 → 1). O 1º bloco sobe por cima da hero (hero com 100vh a mais). */
 main > .secao.bloco { position: sticky; top: var(--st, 0px); }
-main > .secao.bloco::after, .hero-palco::after { content: ""; position: absolute; inset: 0; z-index: 20; pointer-events: none; background: #0B0920; opacity: calc(var(--cobre, 0) * .4); border-radius: inherit; }
+main > .secao.bloco > i.veu-cobre, .hero-palco > i.veu-cobre { position: absolute; inset: 0; z-index: 20; max-width: none; margin: 0; pointer-events: none; background: #0B0920; opacity: 0; border-radius: inherit; will-change: opacity; }
 .hero + .secao.bloco { margin-top: -100vh; margin-top: -100svh; }
 /* a hero vira bloco: depois de atravessar o O, ganha a margem e os cantos dos outros blocos (--k: 0 → 1, app.js) */
 .hero-palco { --gap: var(--lado); clip-path: inset(calc(var(--k, 0) * var(--gap)) calc(var(--k, 0) * var(--gap)) 0 calc(var(--k, 0) * var(--gap)) round calc(var(--k, 0) * 22px)); }
@@ -360,7 +360,7 @@ main > .secao.bloco > * { max-width: var(--largura); margin-left: auto; margin-r
   main > .secao { break-before: page; min-height: 100vh; }
   .hero-palco { clip-path: none !important; }
   main > .secao.bloco, .hero-palco { position: relative !important; transform: none !important; top: 0 !important; }
-  main > .secao.bloco::after, .hero-palco::after { display: none; }
+  .veu-cobre { display: none; }
   .hero + .secao.bloco { margin-top: 0; }
   .rl { transform: none; }
 }
@@ -377,3 +377,38 @@ main > .secao.bloco > * { max-width: var(--largura); margin-left: auto; margin-r
 .som-acordeao .cx-sw-tags span { background: rgb(22 19 58 / .3); border-color: rgb(255 255 255 / .3); color: #fff; }
 .soundcloud .gigante { font-size: clamp(50px, 10.6vw, 168px); }
 
+
+/* VÍDEOS: focus-reel com vídeos verticais (9:16) */
+.videos-rolo .cx-frl-palco { padding: 0; }
+.videos-rolo .cx-frl-item { aspect-ratio: 9 / 16; max-height: none; background: #2B2A7A; }
+.videos-rolo .cx-frl-item.is-ativo { z-index: 2; }
+.videos-rolo .cx-frl-item:nth-child(odd) { background: var(--roxo); }
+.videos-rolo .cx-frl-pausa { padding: 13px 18px; background: rgb(255 255 255 / .1); color: #fff; font-weight: 600; }
+.videos-rolo .cx-frl-som { background: var(--roxo); border-color: transparent; }
+.videos-rolo .cx-frl-num { color: #A98BFF; }
+.booker { margin: 0 0 22px; }
+.booker .rotulo { display: block; margin-bottom: 6px; }
+.booker strong { font: 700 clamp(26px, 2.8vw, 42px)/1.05 var(--fonte-titulo); letter-spacing: -.04em; }
+
+/* ───────────── TELAS DE TOQUE: nada que pisque ───────────── */
+.embed-spotify { min-height: 152px; }
+.outra .embed { min-height: 80px; }
+@media (hover: none) {
+  /* alturas fixas mesmo quando a barra do navegador some e volta */
+  .cenario { inset: 0 0 auto; height: 100vh; height: 100lvh; }
+  .hero-palco { height: 100vh; height: 100lvh; }
+  .hero + .secao.bloco { margin-top: -100vh; margin-top: -100lvh; }
+  .hud-d { bottom: calc(30px + 100lvh - 100svh); }
+  /* vidro, grão misturado e filtros animados recalculam a tela inteira a cada quadro */
+  .topo { background: rgb(13 11 32 / .9); backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .bloco-fundo .cx-grain-overlay, .cena-grao, .redes-cards .rede-ruido .cx-tag-grao { display: none; }
+  .cenario-halos[data-efeito="lava"] .cx-tag-bolha { filter: none !important; }
+  .cenario-halos[data-efeito="lava"] .b1 { background: radial-gradient(closest-side, var(--c1) 10%, var(--c2) 50%, transparent) !important; }
+  .cenario-halos[data-efeito="lava"] .b2 { background: radial-gradient(closest-side, var(--c3) 15%, var(--c2) 55%, transparent) !important; }
+  .cenario-halos[data-efeito="lava"] .b3 { background: radial-gradient(closest-side, var(--c2) 15%, var(--c1) 55%, transparent) !important; }
+  .cenario-halos[data-efeito="lava"] .b4 { background: radial-gradient(closest-side, var(--c3) 10%, transparent) !important; }
+  /* o dedo passando não pode embaçar os cards nem esconder/ampliar as fotos */
+  .redes-cards.cx-cards-foco .cx-cf-card { filter: none !important; transform: none !important; opacity: 1 !important; }
+  .galeria-bento.cx-bento-gallery .cx-bg-bloco { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .galeria-bento .cx-bg-bloco > div { transform: none !important; }
+}

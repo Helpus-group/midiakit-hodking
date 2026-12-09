@@ -78,12 +78,15 @@
       var im = new Image(); im.alt = p.alt; im.decoding = "async";
       if (p.pos) im.style.objectPosition = p.pos;
       var nova = camada(p, im); nova.classList.add("is-entrando");
-      im.onload = function () {
+      function entrar() {
+        // internet lenta: se a cortina não acabar antes de o painel ficar limpo, deixa para a próxima vez
+        if (performance.now() - p.desde > 1400) { p.idx = (p.idx - 1 + p.fila.length) % p.fila.length; p.trocando = false; return; }
         p.appendChild(nova); nova.montar();
         requestAnimationFrame(function () { requestAnimationFrame(function () { nova.classList.remove("is-entrando"); }); });
         setTimeout(function () { if (p.atual !== nova) { p.atual.remove(); p.atual = nova; } p.trocando = false; }, 1300);
         var pre = new Image(); pre.src = p.fila[(p.idx + 1) % p.fila.length];
-      };
+      }
+      im.onload = function () { if (im.decode) im.decode().then(entrar, entrar); else entrar(); };
       im.onerror = function () { p.trocando = false; };
       im.src = p.fila[p.idx];
     }
@@ -92,9 +95,9 @@
     function aplicar(troca) {
       paineis.forEach(function (p, i) {
         var efeito = (i + fase) % 2 === 0;
-        p.classList.toggle("is-efeito", efeito);
+        p.classList.toggle("is-efeito", efeito); if (efeito) p.desde = performance.now();
         // a foto muda enquanto o painel está pontilhado (sem salto na foto limpa)
-        if (troca && efeito) setTimeout(function () { trocar(p); }, 1000 + i * 140);
+        if (troca && efeito) setTimeout(function () { trocar(p); }, 950 + i * 100);
       });
     }
     aplicar(false);

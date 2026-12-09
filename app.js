@@ -61,7 +61,7 @@
     // depois do zoom, a hero se encaixa como bloco (margem + cantos iguais aos dos outros blocos)
     var k = reduz ? 1 : Math.max(0, Math.min(1, (p - .76) / .2)); k = k * k * (3 - 2 * k);
     palco.style.setProperty("--k", k.toFixed(3));
-    topo.classList.toggle("is-visivel", scrollY > hero.offsetHeight - innerHeight * 1.4);
+    topo.classList.toggle("is-visivel", scrollY > hero.offsetHeight - g.H * 1.4);
     body.classList.toggle("is-abertura", p < .7);
   }
 
@@ -113,30 +113,44 @@
      Cada bloco gruda (sticky) quando o fim dele chega ao pé da tela; o seguinte sobe por cima.
      Enquanto é coberto, o de baixo encolhe um pouco e escurece. Fotos e textos não têm paralaxe própria. */
   var pilha = [palco].concat($$("main > .secao.bloco"), [$(".rodape")]);
+  // no celular a barra do navegador some e volta durante a rolagem e muda o innerHeight:
+  // a altura de referência só é lida de novo quando a LARGURA muda (senão os blocos grudados pulam)
+  var toque = semHover, larg = innerWidth, altRef = 0;
+  function altura() { return toque ? (altRef || (altRef = palco.clientHeight)) : innerHeight; }
+  pilha.forEach(function (el, i) {
+    if (i === pilha.length - 1) return;
+    var v = document.createElement("i"); v.className = "veu-cobre"; v.setAttribute("aria-hidden", "true");
+    el.appendChild(v); el.__veu = v;
+  });
+  var rolo = $(".videos-rolo");
   function medirPilha() {
     for (var i = 1; i < pilha.length - 1; i++) {
       var el = pilha[i];
       var gap = parseFloat(getComputedStyle(el).marginBottom) || 0;   // gruda com o mesmo respiro do topo e da base
-      el.style.setProperty("--st", Math.min(gap, innerHeight - el.offsetHeight - gap) + "px");
+      el.style.setProperty("--st", Math.min(gap, altura() - el.offsetHeight - gap) + "px");
     }
   }
   function paralaxe() {
-    if (reduz) return;
     var H = innerHeight;
+    var caixas = pilha.map(function (el) { return el.getBoundingClientRect(); });   // lê tudo antes de escrever
     for (var i = 0; i < pilha.length - 1; i++) {
-      var el = pilha[i], prox = pilha[i + 1].getBoundingClientRect().top;
+      var el = pilha[i], prox = caixas[i + 1].top;
       var q = Math.max(0, Math.min(1, 1 - prox / H));
       // bloco 100% coberto pelo seguinte: desliga o fundo animado (libera o WebGL; o celular tem limite de contextos)
-      var ra = el.getBoundingClientRect(), rb = pilha[i + 1].getBoundingClientRect();
-      var coberto = rb.top <= Math.max(ra.top, 0) + 1 && rb.bottom >= Math.min(ra.bottom, H) - 1;
+      // (só depois que o bloco seguinte também começou a ser coberto: na volta, o fundo já está lá antes de reaparecer)
+      var ra = caixas[i], rb = caixas[i + 1], rc = caixas[i + 2];
+      var coberto = rb.top <= Math.max(ra.top, 0) + 1 && rb.bottom >= Math.min(ra.bottom, H) - 1 && !!rc && rc.top < H * .7;
       if (coberto !== el.__cob) { el.__cob = coberto; el.classList.toggle("is-coberto", coberto); }
       if (q === el.__q) continue;
       el.__q = q;
-      if (q <= 0) { el.style.transform = ""; el.style.removeProperty("--cobre"); continue; }
-      var r = el.getBoundingClientRect();
+      if (rolo && el.contains(rolo)) rolo.dispatchEvent(new CustomEvent("cx:ativo", { detail: q < .6 }));   // coberto: pausa o vídeo e o som
+      if (reduz) continue;
+      el.__veu.style.opacity = (q * .4).toFixed(3);
+      if (toque) continue;   // no celular só escurece: redimensionar blocos enormes faz a tela piscar
+      if (q <= 0) { el.style.transform = ""; continue; }
+      var r = caixas[i];
       el.style.transformOrigin = "50% " + (H / 2 - r.top).toFixed(0) + "px";   // encolhe em direção ao meio da tela
       el.style.transform = "scale(" + (1 - q * .05).toFixed(4) + ")";
-      el.style.setProperty("--cobre", q.toFixed(3));
     }
   }
 
@@ -170,7 +184,9 @@
     pedido = requestAnimationFrame(function () { pedido = 0; lerRolagem(); paralaxe(); });
   }
 
-  addEventListener("resize", function () { medir(); medirPilha(); paralaxe(); });
+  addEventListener("resize", function () {
+    if (toque && innerWidth === larg) return;   // só a barra do navegador
+    larg = innerWidth; altRef = 0; medir(); medirPilha(); paralaxe(); });
   if ("ResizeObserver" in window) new ResizeObserver(function () { medirPilha(); paralaxe(); }).observe($("main"));
   addEventListener("scroll", aoRolar, { passive: true });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(medir);

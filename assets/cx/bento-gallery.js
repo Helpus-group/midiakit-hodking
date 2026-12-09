@@ -8,7 +8,7 @@
            data-cinza-hover (sim|nao), data-overlay ("#000 0.2"),
            data-lightbox (sim|nao), data-lightbox-opacidade (.9),
            data-duracao (.3 s), data-blocos ("índice:colunasxlinhas, ..."),
-           data-moldura (sim|nao), data-entrada (sim|nao).
+           data-ordem (sim = encaixa na ordem do HTML), data-moldura (sim|nao), data-entrada (sim|nao).
    Recriado a partir das opções e do comportamento do "Bento Gallery" do Framer; nenhum código copiado. */
 (function () {
   var celular = matchMedia("(max-width: 700px)");
@@ -21,7 +21,8 @@
   }
 
   // encaixa os blocos grandes primeiro (no primeiro espaço livre), depois as fotos restantes 1x1
-  function encaixar(n, cols, linhasFixas, blocos) {
+  // com data-ordem="sim", tudo entra na ordem do HTML (dá para intercalar grandes e pequenas)
+  function encaixar(n, cols, linhasFixas, blocos, ordem) {
     var ocup = [], pos = new Array(n), usados = {};
     function livre(r, c, w, h) {
       if (c + w > cols) return false;
@@ -33,6 +34,10 @@
     function achar(w, h) {
       for (var r = 0; r < 200; r++) for (var c = 0; c < cols; c++) if (livre(r, c, w, h)) return [r, c];
       return null;
+    }
+    if (ordem) {
+      var por = {}; blocos.forEach(function (b) { por[b.i] = b; });
+      blocos = []; for (var q = 0; q < n; q++) blocos.push(por[q] || { i: q, c: 1, l: 1 });
     }
     blocos.forEach(function (b) {
       if (b.i >= n || usados[b.i]) return;
@@ -119,7 +124,7 @@
       el.style.gridTemplateColumns = "repeat(" + cols + ", minmax(0, 1fr))";
       var alt = o.alturaLinha || "220";
       el.style.setProperty("--cx-bg-linha", /^[\d.]+$/.test(alt) ? alt + "px" : alt);
-      var pos = encaixar(els.length, cols, linhas, blocos);
+      var pos = encaixar(els.length, cols, linhas, blocos, o.ordem === "sim");
       els.forEach(function (b, i) {
         var p = pos[i];
         if (!p) { b.style.display = "none"; return; }

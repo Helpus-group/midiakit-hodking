@@ -1,0 +1,18 @@
+/* Focus Reel · cx-frl */
+.cx-frl { --cx-frl-w: 400px; --cx-frl-raio: 4px; position: relative; }
+.cx-frl-palco { position: relative; display: grid; place-items: center; gap: 22px; padding: 30px 0; overflow: hidden; outline: none; user-select: none; }
+.cx-frl.is-fixo .cx-frl-palco { position: sticky; top: 0; height: 100vh; align-content: center; }
+.cx-frl-fila { display: grid; justify-items: center; width: 100%; }
+.cx-frl-item { grid-area: 1 / 1; width: min(var(--cx-frl-w), 60vw); aspect-ratio: 4 / 5; max-height: 70vh; border-radius: var(--cx-frl-raio); overflow: hidden; background: var(--fundo-2); transform-origin: 50% 50%; cursor: pointer; }
+.cx-frl-item img, .cx-frl-item video { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+.cx-frl-placar { display: flex; gap: 16px; align-items: baseline; font: 500 13px/1 var(--fonte-texto); letter-spacing: .06em; }
+.cx-frl-num { color: var(--acento); font-variant-numeric: tabular-nums; }
+.cx-frl-tit { font: 600 clamp(16px, 1.8vw, 22px)/1.1 var(--fonte-titulo); }
+.cx-frl-pausa { position: absolute; right: var(--gutter, 24px); bottom: 30px; padding: 9px 14px; border-radius: 99px; border: 1px solid var(--linha); background: var(--fundo-2); color: var(--texto); font: 500 12px/1 var(--fonte-texto); cursor: pointer; }
+.cx-frl.is-fixo .cx-frl-pausa { bottom: 6vh; }
+.cx-frl-item { position: relative; }
+.cx-frl-item .cx-frl-capa { position: absolute; inset: 0; transition: opacity .35s; }
+.cx-frl-item.is-tocando .cx-frl-capa { opacity: 0; }
+.cx-frl-botoes { display: flex; gap: 8px; }
+.cx-frl-botoes .cx-frl-pausa { position: static; }
+.cx-frl-pausa[hidden] { display: none; }
