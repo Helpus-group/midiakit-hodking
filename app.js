@@ -139,7 +139,10 @@
       // bloco 100% coberto pelo seguinte: desliga o fundo animado (libera o WebGL; o celular tem limite de contextos)
       // (só depois que o bloco seguinte também começou a ser coberto: na volta, o fundo já está lá antes de reaparecer)
       var ra = caixas[i], rb = caixas[i + 1], rc = caixas[i + 2];
-      var coberto = rb.top <= Math.max(ra.top, 0) + 1 && rb.bottom >= Math.min(ra.bottom, H) - 1 && !!rc && rc.top < H * .7;
+      var cobre = function (r) { return r.top <= Math.max(ra.top, 0) + 1 && r.bottom >= Math.min(ra.bottom, H) - 1; };
+      var coberto = cobre(rb) && !!rc && rc.top < H * .7;
+      // bloco seguinte mais curto (ex.: Redes sobre Vídeos): vale também um bloco mais à frente que já o cubra inteiro
+      for (var j = i + 2; !coberto && j < pilha.length - 1; j++) coberto = caixas[j].top < H && cobre(caixas[j]);
       if (coberto !== el.__cob) { el.__cob = coberto; el.classList.toggle("is-coberto", coberto); }
       if (q === el.__q) continue;
       el.__q = q;

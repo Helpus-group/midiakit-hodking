@@ -255,6 +255,9 @@ main > .secao.bloco > .bloco-fundo, .rodape-cartao > .bloco-fundo { position: ab
 main > .secao.bloco > :not(.bloco-fundo), .rodape-cartao > :not(.bloco-fundo) { position: relative; z-index: 1; }
 .bloco-fundo .cx-fluid-mesh-gradient { background: transparent; }
 .is-coberto > .bloco-fundo, .hero-palco.is-coberto > .hero-fundo, .hero-palco.is-coberto > .hero-grao { display: none; }
+/* bloco 100% coberto pelo seguinte: deixa de ser desenhado. Com o empilhamento, todos os blocos de trás continuam
+   "na tela"; no celular isso estourava a memória de vídeo e os blocos da frente apareciam pela metade ou piscando. */
+main > .secao.bloco.is-coberto, .hero-palco.is-coberto { visibility: hidden; }
 .bloco-fundo .cx-grain-overlay { z-index: 1; }
 .cena-grao.cx-grain-overlay { z-index: 2; }
 .hero-grao.cx-grain-overlay { z-index: 0; }
@@ -408,6 +411,8 @@ main > .secao.bloco > * { max-width: var(--largura); margin-left: auto; margin-r
   .cenario-halos[data-efeito="lava"] .b3 { background: radial-gradient(closest-side, var(--c2) 15%, var(--c1) 55%, transparent) !important; }
   .cenario-halos[data-efeito="lava"] .b4 { background: radial-gradient(closest-side, var(--c3) 10%, transparent) !important; }
   /* o dedo passando não pode embaçar os cards nem esconder/ampliar as fotos */
+  /* fundo dos cards de Redes parado no toque: o degradê que corre redesenhava os 6 cards a cada quadro */
+  .redes-cards .rede-ruido .cx-tag-base { animation: none; background-position: 35% 50%; }
   .redes-cards.cx-cards-foco .cx-cf-card { filter: none !important; transform: none !important; opacity: 1 !important; }
   .galeria-bento.cx-bento-gallery .cx-bg-bloco { opacity: 1 !important; transform: none !important; transition: none !important; }
   .galeria-bento .cx-bg-bloco > div { transform: none !important; }
